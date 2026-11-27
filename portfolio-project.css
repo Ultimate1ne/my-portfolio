@@ -1,0 +1,95 @@
+body {
+    background-color: rgba(245, 222, 179, 0.148);
+}
+
+header h1 {
+    text-align: center;
+    font-family: 'Roboto';
+}
+
+header p {
+    text-align: center;
+    font-family: 'Roboto';
+    color: rgb(132, 132, 132);
+}
+
+main {
+    margin-top: 150px;
+    /* margin-left: 50px; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+main .lovera-div, .scalar-div {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    border: 1px solid rgba(80, 79, 79, 0.101);
+    border-radius: 15px;
+}
+
+main .lovera-div .lovera-image, .scalar-image {
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+main .lovera-div h2, .scalar-div h2 {
+    font-family: 'Roboto';
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+main .lovera-div p, .scalar-div p {
+    font-family: 'Roboto';
+    font-weight: bold;
+    color: grey;
+    margin-left: 15px;
+}
+
+main .lovera-div .external-link, .scalar-div .external-link {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+}
+
+main .lovera-div .external-link img, .scalar-div .external-link img {
+    width: 25px;
+    height: 25px;
+}
+
+main .lovera-div .external-link p, .scalar-div .external-link p  {
+    font-family: 'Roboto';
+    font-weight: bold;
+    color: skyblue;
+}
+
+main .loading-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(80, 79, 79, 0.101);
+    border-radius: 15px;
+    padding: 120px 100px;
+    background-color: rgba(7, 112, 144, 0.34);
+}
+
+main .loading-div img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+}
+main .loading-div h3 {
+    font-family: 'Roboto';
+    font-weight: bold;
+    color: blue;
+}
+
+
+
+
