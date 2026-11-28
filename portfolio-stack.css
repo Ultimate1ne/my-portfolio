@@ -26,8 +26,8 @@ nav li {
     list-style-type: none;
 }
 nav img {
-    width: 60px;
-    height: 60px;
+    width: 40px;
+    height: 40px;
     object-fit: cover;
     border-radius: 20px;
 }
@@ -57,26 +57,61 @@ main h2 {
 }
 
 section {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* grid-template-rows: repeat(2, 1fr); */
+  /* width: 80%; */
+  margin: 0 auto;
+  place-items: center;
+  row-gap: 5px;
+  margin-top: 50px;
 }
 
 section .html, .css, .js, .react {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     background: rgb(255, 255, 255, 0.06);
     border: 1px solid rgba(255, 255, 255, 0.14);
     backdrop-filter: blur(16px) saturate(180%);
     -webkit-backdrop-filter: blur(16px) saturate(180%);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
-    border-radius: 30px;
-    margin-top: 40px;
-    margin-left: 150px;
-    margin-right: 200px;
-    padding-top: 20px;
-    cursor: pointer;
+    width: 50%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    padding-top: 10px;
+    column-gap: 10px;
+    margin-top: 30px;
+}
+
+section .html img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+section .css img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+section .js img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+section .react img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+section .html h3, .css h3, .js h3, .react h3 {
+    font-family: 'Roboto';
+    text-align: center;
+    margin-top: 6px;
 }
 
 section .html:hover {
@@ -199,4 +234,68 @@ footer p {
     margin-left: 15px;
     font-weight: bold;
     color: rgb(31, 31, 31);
+}
+
+@media (max-width: 768px) {
+    nav img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 20px;
+    text-align: center;
+    }
+
+    header {
+    display: flex;
+    align-items: center;
+    }
+
+    header img {
+        height: 30px;
+        width: 30px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .header-2 img {
+        height: 30px;
+        width: 30px;
+    }
+
+    .header-2 h1 {
+        font-size: 25px;
+    }
+
+    main h2 {
+        font-size: 15px;
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section .html, .css, .js, .react {
+        width: 60%;
+    }
+
+    .section-2 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+    }
+
+    .section-2 .node-js, .database {
+        width: 60%;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+
 }
